@@ -3,3 +3,26 @@
 /blog/detatouage-laser-nice-guide  /detatouage-laser-nice.html  301
 /blog/hifu-nice-guide              /hifu-nice.html              301
 /plan-du-site.html                 /                            301
+
+# URL sans extension -> URL canonique .html (consolidation des doublons, 30/11/2026)
+/a-propos-dr-assouline                  /a-propos-dr-assouline.html                  301!
+/detatouage-laser-nice                  /detatouage-laser-nice.html                  301!
+/detatouage-sourcils-microblading-nice  /detatouage-sourcils-microblading-nice.html  301!
+/ems-corps-nice                         /ems-corps-nice.html                         301!
+/epilation-laser-homme-nice             /epilation-laser-homme-nice.html             301!
+/epilation-laser-maillot-nice           /epilation-laser-maillot-nice.html           301!
+/epilation-laser-nice                   /epilation-laser-nice.html                   301!
+/greffe-barbe-nice                      /greffe-barbe-nice.html                      301!
+/greffe-cheveux-femme-nice              /greffe-cheveux-femme-nice.html              301!
+/greffe-cheveux-homme-nice              /greffe-cheveux-homme-nice.html              301!
+/greffe-de-cheveux-nice                 /greffe-de-cheveux-nice.html                 301!
+/hifu-nice                              /hifu-nice.html                              301!
+/hydrafacial-nice                       /hydrafacial-nice.html                       301!
+/led-luminotherapie-nice                /led-luminotherapie-nice.html                301!
+/mentions-legales                       /mentions-legales.html                       301!
+/microneedling-nice                     /microneedling-nice.html                     301!
+/miradry-nice                           /miradry-nice.html                           301!
+/peeling-chimique-nice                  /peeling-chimique-nice.html                  301!
+/politique-confidentialite              /politique-confidentialite.html              301!
+/radiofrequence-nice                    /radiofrequence-nice.html                    301!
+/traitement-chute-cheveux-nice          /traitement-chute-cheveux-nice.html          301!

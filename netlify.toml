@@ -1,0 +1,4 @@
+# Désactive la réécriture des liens internes en URL sans extension (« Pretty URLs ») :
+# les liens doivent pointer vers les URL canoniques .html
+[build.processing.html]
+  pretty_urls = false
