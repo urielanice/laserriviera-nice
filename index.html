@@ -602,7 +602,7 @@ footer { background:var(--noir-charbon); color:rgba(255,255,255,0.7); padding:3r
         <span class="en-only">Medical <em>laser expertise</em><br>in Nice, on the French Riviera</span>
       </h1>
       <p class="hero-lead">
-        <span class="fr-only">Épilation laser, greffe de cheveux FUE, détatouage PicoLaser, photorajeunissement, HIFU, MiraDry, LED et Hydrafacial Syndeo — réalisés sous encadrement médical par le Dr Assouline, chirurgien esthétique à Nice.</span>
+        <span class="fr-only"><a href="epilation-laser-nice.html" style="color:inherit;text-decoration:underline;">Épilation laser à Nice</a>, <a href="detatouage-laser-nice.html" style="color:inherit;text-decoration:underline;">détatouage PicoLaser</a>, <a href="hifu-nice.html" style="color:inherit;text-decoration:underline;">HIFU visage</a>, <a href="hydrafacial-nice.html" style="color:inherit;text-decoration:underline;">Hydrafacial Syndeo</a>, greffe de cheveux FUE, photorajeunissement, MiraDry et LED — réalisés sous encadrement médical par le Dr Assouline, chirurgien esthétique à Nice.</span>
         <span class="en-only">Laser hair removal, FUE hair transplant, PicoLaser tattoo removal, photo-rejuvenation, HIFU, MiraDry, LED and Hydrafacial Syndeo — performed under medical supervision by Dr Assouline, aesthetic surgeon in Nice.</span>
       </p>
       <div class="hero-cta">
@@ -998,18 +998,25 @@ footer { background:var(--noir-charbon); color:rgba(255,255,255,0.7); padding:3r
 </div>
 
 <script>
-// Lang switch
+// Lang switch (le titre FR reste celui de la balise title statique)
+const PAGE_TITLE_FR = document.title;
 function setLang(lang) {
   document.getElementById('html-root').setAttribute('lang', lang);
   document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
   document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-  localStorage.setItem('lang', lang);
+  try { localStorage.setItem('lang', lang); } catch (e) {}
   // Update meta for SEO
   document.documentElement.lang = lang;
-  document.title = lang === 'en' ? 'Laser Centre Nice | Dr Assouline — Hair Transplant, Laser, HIFU' : 'Clinique Laser Nice — Épilation, Détatouage, Greffe FUE';
+  document.title = lang === 'en' ? 'Laser Clinic Nice — Hair Removal, Tattoo Removal, HIFU' : PAGE_TITLE_FR;
 }
 // Init from localStorage or browser
-const savedLang = localStorage.getItem('lang') || (navigator.language.startsWith('fr') ? 'fr' : 'en');
+// Langue : paramètre ?lang (cf. hreflang), sinon choix mémorisé, sinon français (x-default)
+let savedLang = 'fr';
+try {
+  const qLang = new URLSearchParams(location.search).get('lang');
+  if (qLang === 'en' || qLang === 'fr') savedLang = qLang;
+  else if (localStorage.getItem('lang') === 'en') savedLang = 'en';
+} catch (e) {}
 setLang(savedLang);
 
 // Header scroll
