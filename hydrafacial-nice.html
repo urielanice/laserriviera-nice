@@ -43,10 +43,13 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalBusiness", "MedicalClinic"],
+  "@type": [
+    "MedicalBusiness",
+    "MedicalClinic"
+  ],
   "@id": "https://laserriviera-nice.fr/#clinique",
   "name": "Clinique Laser de la Riviera",
-  "description": "Soin Hydrafacial Syndeo à Nice par la Clinique Laser de la Riviera. Nettoyage, exfoliation, extraction et infusion d'actifs personnalisés en une seule séance. Effet d'éclat généralement perceptible dès la fin de la séance, sans éviction sociale habituelle.",
+  "description": "Centre laser et médecine esthétique à Nice : soin Hydrafacial Syndeo (nettoyage, exfoliation, extraction, infusion d'actifs), effet d'éclat temporaire, sans éviction sociale habituelle.",
   "url": "https://laserriviera-nice.fr/",
   "telephone": "+33493212152",
   "priceRange": "€€€",
@@ -58,14 +61,52 @@
     "addressRegion": "Alpes-Maritimes",
     "addressCountry": "FR"
   },
-  "geo": {"@type": "GeoCoordinates", "latitude": 43.6978, "longitude": 7.2619},
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.6978,
+    "longitude": 7.2619
+  },
   "availableService": {
     "@type": "MedicalProcedure",
-    "name": "Hydrafacial Syndeo — Soin visage nouvelle génération",
-    "description": "Traitement visage par vortex-fusion : nettoyage, exfoliation, extraction des impuretés et infusion d'actifs hydratants et antioxydants. Pas d'éviction sociale habituelle.",
-    "bodyLocation": "Visage"
+    "name": "Hydrafacial Syndeo — soin du visage",
+    "description": "Soin du visage par hydradermabrasion : nettoyage, exfoliation douce, aspiration des impuretés et application d'actifs hydratants. Effet temporaire, 4 à 6 semaines en moyenne.",
+    "bodyLocation": "Visage",
+    "procedureType": "https://schema.org/NoninvasiveProcedure",
+    "howPerformed": "Pièce à main associant aspiration et solutions exfoliantes puis hydratantes ; séance de 45 à 60 minutes.",
+    "preparation": "Examen de la peau, vérification des contre-indications, arrêt du rétinol et des exfoliants quelques jours avant.",
+    "followup": "Reprise des activités le jour même ; protection solaire SPF 50, pas de sauna ni de sport intense pendant 24 à 48 heures."
   },
-  "founder": {"@type": "Physician", "name": "Dr Uriel Assouline", "medicalSpecialty": ["PlasticSurgery"]}
+  "founder": {
+    "@type": "Physician",
+    "name": "Dr Uriel Assouline",
+    "medicalSpecialty": [
+      "PlasticSurgery"
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "@id": "https://laserriviera-nice.fr/hydrafacial-nice.html#page",
+  "url": "https://laserriviera-nice.fr/hydrafacial-nice.html",
+  "name": "Hydrafacial Nice — Syndeo : soin visage, prix, déroulé",
+  "inLanguage": "fr-FR",
+  "dateModified": "2026-12-16",
+  "about": {
+    "@type": "MedicalProcedure",
+    "name": "Hydrafacial Syndeo"
+  },
+  "publisher": {
+    "@id": "https://laserriviera-nice.fr/#clinique"
+  },
+  "citation": [
+    "https://doi.org/10.1111/j.1473-2165.2008.00406.x",
+    "https://doi.org/10.1111/srt.13684",
+    "https://pubmed.ncbi.nlm.nih.gov/36569524/"
+  ]
 }
 </script>
 
@@ -77,28 +118,83 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que le Hydrafacial Syndeo ?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Le Hydrafacial Syndeo est un soin visage médicalisé qui combine en une seule séance : nettoyage en profondeur, exfoliation des cellules mortes, extraction des impuretés et infusion d'actifs hydratants et antioxydants. La technologie vortex-fusion brevetée permet de réaliser ces étapes en une séance, généralement bien tolérée et sans éviction sociale."}
+      "name": "Qu’est-ce que l’Hydrafacial Syndeo ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’Hydrafacial Syndeo est un soin du visage par hydradermabrasion. En une séance de 45 à 60 minutes, il associe nettoyage, exfoliation douce, aspiration des impuretés et application d’actifs hydratants. Syndeo est le nom de l’appareil utilisé."
+      }
     },
     {
       "@type": "Question",
-      "name": "Combien de séances Hydrafacial faut-il ?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Une seule séance suffit pour des résultats visibles immédiatement, avec un effet qui dure 4 à 6 semaines. Pour des résultats cumulatifs et durables sur la qualité de la peau, une séance mensuelle est recommandée. Sur 6 mois, les patients observent une transformation progressive et profonde."}
+      "name": "Quel est le prix d’un Hydrafacial à Nice ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "À la Clinique Laser de la Riviera, la séance est à 165 € (Essentielle), 215 € (Intense) ou 275 € (Suprême). Le forfait de 6 séances est établi sur devis. Voir la grille de prix."
+      }
     },
     {
       "@type": "Question",
-      "name": "Le Hydrafacial est-il douloureux ?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Non. Le Hydrafacial Syndeo est décrit par les patients comme une expérience agréable et relaxante. La séance est en général bien tolérée ; une légère rougeur transitoire est possible. Vous pouvez reprendre vos activités immédiatement après la séance."}
+      "name": "Combien de temps dure l’effet d’un Hydrafacial ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’effet d’éclat dure en moyenne 4 à 6 semaines. Il varie selon la peau, l’exposition au soleil, le tabac et la routine quotidienne. C’est un effet temporaire, qui s’entretient."
+      }
     },
     {
       "@type": "Question",
-      "name": "Le Hydrafacial convient-il à tous les types de peau ?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le Hydrafacial Syndeo s'adapte à tous les types de peau : peau sèche, grasse, mixte, sensible, mature. Le praticien personnalise les actifs infusés selon vos besoins spécifiques ce jour-là, ce qui en fait l'un des soins les plus polyvalents disponibles."}
+      "name": "Combien de séances d’Hydrafacial faut-il ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une séance peut suffire pour un coup d’éclat. Pour des pores encombrés ou une peau grasse, une séance par mois environ est souvent proposée, puis le rythme est adapté. Aucun nombre de séances n’est imposé."
+      }
     },
     {
       "@type": "Question",
-      "name": "Quel est le prix d'un Hydrafacial à Nice ?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Le tarif d'une séance Hydrafacial Syndeo à la Clinique Laser de la Riviera est de 165 € (formule Essentielle), 215 € (formule Intense) ou 275 € (formule Suprême), selon le protocole choisi. Un devis personnalisé est établi lors de la consultation. Des forfaits mensuels sont disponibles pour les protocoles longs."}
+      "name": "L’Hydrafacial est-il douloureux ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le soin est en général bien toléré. On ressent une fraîcheur et une aspiration, parfois de légers picotements pendant l’exfoliation. L’intensité de l’aspiration est réglable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on faire un Hydrafacial quand on a de l’acné ou de la rosacée ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En cas d’acné légère, le soin peut compléter un traitement, après avis médical. Il est évité sur une acné très inflammatoire et pendant une poussée de rosacée. Dans ces situations, une consultation dermatologique passe en premier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on faire un Hydrafacial enceinte ou pendant l’allaitement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Par prudence, le soin n’est pas réalisé sans avis médical, car certaines solutions contiennent des acides exfoliants et d’autres actifs. Signalez toujours une grossesse ou un allaitement en prenant rendez-vous."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on se maquiller et s’exposer au soleil après un Hydrafacial ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le maquillage est en général repris le lendemain. Évitez l’exposition directe pendant les jours qui suivent et appliquez une protection SPF 50. La peau fraîchement exfoliée est plus sensible au soleil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il faire l’Hydrafacial avant ou après des injections ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De préférence avant, quelques jours plus tôt. Après une toxine botulique ou de l’acide hyaluronique, il faut attendre le délai fixé par le médecin, car l’aspiration et les manipulations du visage ne sont pas souhaitables juste après."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où faire un Hydrafacial Syndeo près de Cagnes-sur-Mer ou de Monaco ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La Clinique Laser de la Riviera se trouve au 31 rue Meyerbeer, 06000 Nice (Carré d’Or). Depuis Cagnes-sur-Mer, Saint-Laurent-du-Var ou Monaco, on y accède en voiture ou en TER jusqu’à la gare de Nice-Ville. Rendez-vous au 04 93 21 21 52 ou sur Doctolib."
+      }
     }
   ]
 }
@@ -277,7 +373,7 @@ header {
 }
 .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
 section { padding: 5rem 0; }
-section:nth-child(even) { background: var(--gris-clair); }
+section:nth-child(even):not(.cta-banner):not(.hero) { background: var(--gris-clair); }
 .section-badge {
   display: inline-block;
   font-size: 0.75rem;
@@ -511,6 +607,20 @@ footer a:hover { color: var(--or-champagne); }
 .tarifs-table tr:nth-child(even) td { background: rgba(107,39,55,0.03); }
 .tarifs-table td strong { color: var(--texte); }
 </style>
+<style>
+.nav-links { display:flex; gap:1.2rem; flex-wrap:wrap; align-items:center; }
+.nav-links a { font-size:0.82rem; text-decoration:none; color:inherit; opacity:0.85; }
+.nav-links a:hover { opacity:1; text-decoration:underline; }
+.nav-links a[aria-current="page"] { font-weight:600; opacity:1; }
+@media (max-width: 900px) { .nav-links a:not(.nav-back) { display:none; } }
+.table-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.table-scroll .tarifs-table { min-width:640px; background:#fff; }
+main p a:not([class]), main td a, main li a { color:var(--bordeaux); }
+section.cta-banner { background:linear-gradient(135deg, var(--bordeaux), #8B4A57); }
+.cta-banner .btn-primary, .cta-banner .btn-outline { display:inline-block; margin:0.4rem !important; }
+@media (max-width: 480px) { .nav-links { display:none; } }
+.sources { margin-top:1.5rem; font-size:.85rem; }
+</style>
 <style>.logo-img{height:56px;width:auto;display:block}.nav-logo .logo-img{height:50px}.footer-brand .logo-img{height:90px;margin-bottom:12px}@media(max-width:700px){.logo-img{height:44px}}</style>
 <link rel="icon" type="image/png" href="/favicon-riviera.png">
 <link rel="apple-touch-icon" href="/favicon-riviera.png">
@@ -542,9 +652,7 @@ footer a:hover { color: var(--or-champagne); }
 <header>
   <div class="nav-wrapper">
     <a href="/" class="logo" aria-label="Retour à l'accueil Clinique Laser de la Riviera"><img src="/logo-centre-laser-500.png" alt="Clinique de la Riviera – Centre Laser Nice" class="logo-img" width="440" height="164"><img src="/picto-riviera.png" alt="" aria-hidden="true" class="logo-picto" width="200" height="126"></a>
-    <nav aria-label="Navigation">
-      <a href="/" class="nav-back">← Retour au site</a>
-    </nav>
+    <nav class="nav-links" aria-label="Soins"><a href="/epilation-laser-nice.html">Épilation laser</a><a href="/detatouage-laser-nice.html">Détatouage PicoLaser</a><a href="/hifu-nice.html">HIFU visage</a><a href="/hydrafacial-nice.html" aria-current="page">Hydrafacial</a><a href="/" class="nav-back">Tous les soins →</a></nav>
     <a href="https://www.doctolib.fr/chirurgien-plastique/nice/uriel-assouline" target="_blank" rel="noopener" class="nav-cta">Prendre RDV</a>
   </div>
 </header>
@@ -560,7 +668,7 @@ footer a:hover { color: var(--or-champagne); }
       à Nice — soin du visage médicalisé
     </h1>
     <p class="hero-lead">
-      Le soin visage nouvelle génération qui nettoie, exfolie et hydrate votre peau en profondeur en une seule heure. Séance généralement bien tolérée, sans éviction sociale habituelle.
+      Un soin du visage qui associe nettoyage, exfoliation douce, aspiration des impuretés et application d’actifs hydratants, en une séance de 45 à 60 minutes. Séance généralement bien tolérée, sans éviction sociale habituelle.
     </p>
     <div class="hero-cta">
       <a href="#contact" class="btn-primary">Réserver une séance</a>
@@ -577,12 +685,12 @@ footer a:hover { color: var(--or-champagne); }
       <div class="stat-label">Semaines d'effet en moyenne</div>
     </div>
     <div>
-      <div class="stat-number">60'</div>
+      <div class="stat-number">45–60'</div>
       <div class="stat-label">Durée de la séance</div>
     </div>
     <div>
       <div class="stat-number">0</div>
-      <div class="stat-label">Éviction sociale</div>
+      <div class="stat-label">Jour d’éviction habituel</div>
     </div>
     <div>
       <div class="stat-number">4</div>
@@ -603,10 +711,10 @@ footer a:hover { color: var(--or-champagne); }
         <span class="section-badge">Hydrafacial Nice</span>
         <h2>Hydrafacial à Nice : un soin du visage en quatre étapes</h2>
         <p class="reponse-directe" style="background:#FAF0F2;border-left:4px solid #B76E79;padding:1rem 1.2rem;border-radius:6px;"><strong>En bref :</strong> l’Hydrafacial Syndeo est un soin du visage en quatre étapes (nettoyage, exfoliation douce, extraction des impuretés par aspiration, infusion d’actifs), sans éviction sociale habituelle. À la Clinique Laser de la Riviera, 31 rue Meyerbeer à Nice (Carré d’Or), facilement accessible depuis Cagnes-sur-Mer, Saint-Laurent-du-Var ou Monaco, la séance dure environ 45 à 60 minutes ; l’effet d’éclat et d’hydratation est temporaire (en moyenne 4 à 6 semaines) et s’entretient par des séances régulières. Tarifs indicatifs : voir la <a href="#tarifs">grille de prix</a>.</p>
-        <p>Pores dilatés, teint terne, ridules naissantes, peau déshydratée ou imperfections persistantes : le <strong>Hydrafacial Syndeo</strong> peut améliorer ces préoccupations, avec un effet souvent visible dès la séance, qui s'entretient par des soins réguliers. Sa technologie de <strong>vortex-fusion brevetée</strong> combine simultanément nettoyage, exfoliation, extraction et infusion d'actifs personnalisés.</p>
-        <p>Particularité du Hydrafacial Syndeo : il associe <strong>une action douce et un nettoyage en profondeur des pores</strong>. Contrairement à un peeling chimique moyen, il ne nécessite en général pas de période de récupération. Le teint paraît souvent plus frais dès la fin de la séance ; cet effet est temporaire.</p>
+        <p>Pores dilatés, teint terne, ridules naissantes, peau déshydratée ou imperfections persistantes : le <strong>Hydrafacial Syndeo</strong> peut améliorer l’aspect de la peau, avec un effet souvent visible dès la séance, qui s'entretient par des soins réguliers. Le principe, appelé <strong>hydradermabrasion</strong>, consiste à faire passer sur la peau une pièce à main qui exfolie, aspire et dépose des solutions hydratantes dans le même geste.</p>
+        <p>Particularité du Hydrafacial Syndeo : il associe <strong>une exfoliation douce et une aspiration des impuretés des pores</strong>. Contrairement à un peeling chimique moyen, il ne nécessite en général pas de période de récupération. Le teint paraît souvent plus frais dès la fin de la séance ; cet effet est temporaire.</p>
         <ul class="avantages">
-          <li>Plateforme Hydrafacial Syndeo, la plus récente de la marque</li>
+          <li>Appareil Hydrafacial Syndeo</li>
           <li>4 étapes en 1 séance : nettoyage, exfoliation, extraction, infusion</li>
           <li>Actifs personnalisés selon votre type de peau</li>
           <li>Séance généralement bien tolérée, rougeur éventuelle transitoire</li>
@@ -630,8 +738,8 @@ footer a:hover { color: var(--or-champagne); }
   <div class="container">
     <div class="section-header">
       <span class="section-badge">La technologie</span>
-      <h2>Comment fonctionne le Hydrafacial Syndeo ?</h2>
-      <p>La version Syndeo intègre une connectivité intelligente qui permet au praticien de personnaliser en temps réel les actifs infusés selon les besoins spécifiques de votre peau ce jour-là.</p>
+      <h2>Comment fonctionne l’Hydrafacial Syndeo ?</h2>
+      <p>L’embout crée un tourbillon de liquide (effet « vortex ») associé à une aspiration. Le soin agit à la surface de la peau, principalement sur la couche cornée ; les solutions utilisées sont choisies selon l’état de votre peau le jour de la séance.</p>
     </div>
     <div class="two-col">
       <div>
@@ -639,43 +747,43 @@ footer a:hover { color: var(--or-champagne); }
           <div class="step">
             <div class="step-num">1</div>
             <div class="step-content">
-              <h4>Nettoyage & désincrustration</h4>
-              <p>Le vortex d'eau et de solution nettoyante désincruste délicatement les pores, élimine les cellules mortes et prépare la peau à l'infusion.</p>
+              <h4>Nettoyage</h4>
+              <p>Le vortex d'eau et de solution nettoyante retire maquillage, sébum et cellules mortes superficielles et prépare la peau aux étapes suivantes.</p>
             </div>
           </div>
           <div class="step">
             <div class="step-num">2</div>
             <div class="step-content">
               <h4>Exfoliation douce</h4>
-              <p>Élimination des cellules mortes sans agresser l'épiderme. La peau est lissée et son éclat naturel révélé.</p>
+              <p>Une solution à base d’acides doux, de type acide salicylique ou glycolique selon le protocole, ramollit les impuretés et affine le grain de peau. Des picotements légers sont possibles.</p>
             </div>
           </div>
           <div class="step">
             <div class="step-num">3</div>
             <div class="step-content">
               <h4>Extraction des impuretés</h4>
-              <p>Sébum en excès, points noirs et impuretés sont aspirés avec douceur par aspiration contrôlée — sans traumatiser les pores.</p>
+              <p>Sébum en excès, points noirs et impuretés sont retirés par une aspiration réglable, adaptée aux zones sensibles. Cette étape évite en grande partie l’extraction manuelle.</p>
             </div>
           </div>
           <div class="step">
             <div class="step-num">4</div>
             <div class="step-content">
               <h4>Infusion d'actifs personnalisés</h4>
-              <p>Cocktail sur-mesure d'acide hyaluronique, peptides, vitamines C et E, niacinamide — infusé directement dans la peau propre et réceptive.</p>
+              <p>Acide hyaluronique, peptides, vitamines C et E ou niacinamide sont déposés sur une peau propre, selon la formule et les besoins observés.</p>
             </div>
           </div>
         </div>
       </div>
       <div>
-        <h3>Résultat immédiat après la séance</h3>
-        <p>En sortant de la cabine, le teint est <strong>frais, unifié et lumineux</strong>. Les pores sont visiblement réduits. La peau est souple et hydratée. Aucune éviction sociale. Maquillage possible dès le lendemain.</p>
-        <h3 style="margin-top:2rem;">Hydrafacial Syndeo vs soins classiques</h3>
+        <h3>Que voit-on juste après la séance ?</h3>
+        <p>Le teint paraît souvent <strong>plus frais et plus lumineux</strong>, la peau plus souple et mieux hydratée. Une rougeur légère est possible pendant quelques heures. Le maquillage est en général repris le lendemain.</p>
+        <h3 style="margin-top:2rem;">Ce que l’Hydrafacial ne fait pas</h3>
         <div class="card" style="margin-top:1rem;">
           <ul class="avantages">
-            <li><strong>vs Peeling chimique :</strong> action plus superficielle, sans la période de desquamation ni l'éviction de 7 jours</li>
-            <li><strong>vs Micro-dermabrasion :</strong> plus hydratant, infusion d'actifs en plus de l'exfoliation</li>
-            <li><strong>vs Soin esthétique classique :</strong> nettoyage et extraction par aspiration (vortex-fusion), en plus des gestes manuels</li>
-            <li><strong>vs Nettoyer seul :</strong> extraction des pores impossible à faire soi-même sans traumatiser la peau</li>
+            <li><span>Il ne retend pas la peau : pour un relâchement modéré, on discute plutôt du <a href="hifu-nice.html">HIFU visage</a>.</span></li>
+            <li>Il ne comble pas les volumes et n’efface pas les rides d’expression.</li>
+            <li>Il ne corrige pas les cicatrices d’acné en creux ni les taches profondes.</li>
+            <li>Il ne remplace pas le traitement médical d’une acné ou d’une rosacée.</li>
           </ul>
         </div>
       </div>
@@ -683,55 +791,153 @@ footer a:hover { color: var(--or-champagne); }
   </div>
 </section>
 
-<!-- INDICATIONS -->
-<section id="indications">
+<!-- DEROULE -->
+<section id="deroule">
   <div class="container">
     <div class="section-header">
-      <span class="section-badge">Pour qui ?</span>
-      <h2>Le Hydrafacial Syndeo convient à tous les types de peau</h2>
+      <span class="section-badge">En pratique</span>
+      <h2>Comment se déroule une séance d’Hydrafacial à Nice ?</h2>
+      <p>Comptez 45 à 60 minutes sur place, au 31 rue Meyerbeer. Aucun anesthésiant n’est nécessaire dans la grande majorité des cas.</p>
     </div>
     <div class="cards-grid">
       <div class="card">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-        </div>
-        <h3>Peau terne & fatiguée</h3>
-        <p>Stress, manque de sommeil, pollution : le Hydrafacial Syndeo redonne de l'éclat immédiatement. Dès la première séance, le teint est unifié et lumineux.</p>
+        <h3>Avant la séance</h3>
+        <ul class="avantages">
+          <li>Signalez vos traitements, allergies, une grossesse ou un allaitement.</li>
+          <li>Suspendez rétinol, acides exfoliants et gommages quelques jours avant, selon les consignes reçues.</li>
+          <li>Évitez le coup de soleil et les UV : une peau brûlée impose de reporter.</li>
+          <li>Évitez l’épilation à la cire du visage dans les jours qui précèdent.</li>
+        </ul>
       </div>
       <div class="card">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Pores dilatés</h3>
-        <p>L'extraction par vortex désincruste les pores en profondeur — ailes du nez, front, joues — de façon douce. L'effet sur les pores est temporaire et s'entretient par des séances régulières.</p>
+        <h3>Pendant la séance</h3>
+        <ul class="avantages">
+          <li>Examen de la peau et choix des solutions.</li>
+          <li>Nettoyage, exfoliation douce, aspiration, puis application des actifs.</li>
+          <li>Sensation de fraîcheur et d’aspiration, rarement gênante.</li>
+          <li>Rappel des consignes, dont la protection solaire.</li>
+        </ul>
       </div>
       <div class="card">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-        </div>
-        <h3>Peau déshydratée</h3>
-        <p>L'infusion d'acide hyaluronique et de peptides repulpe immédiatement le grain de peau. Ridules de déshydratation visiblement atténuées.</p>
+        <h3>Après la séance</h3>
+        <ul class="avantages">
+          <li>Reprise des activités le jour même.</li>
+          <li>Protection solaire SPF 50 et pas d’exposition directe les jours suivants, un point important sur la Côte d’Azur.</li>
+          <li>Pas de sauna, hammam ni sport intense pendant 24 à 48 heures.</li>
+          <li>Reprise du rétinol et des acides après quelques jours, quand la peau est calme.</li>
+        </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDICATIONS -->
+<section id="indications" style="background:var(--gris-clair);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge">Pour qui ?</span>
+      <h2>Pour quels types de peau l’Hydrafacial est-il adapté ?</h2>
+      <p>Le soin peut être envisagé sur la plupart des types de peau et des phototypes, après examen. Ce que l’on peut en attendre dépend du point de départ.</p>
+    </div>
+    <div class="table-scroll"><table class="tarifs-table">
+      <thead><tr><th>Votre peau</th><th>Ce que le soin peut apporter</th><th>Limites et précautions</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Teint terne, peau fatiguée</strong></td><td>Éclat et grain de peau plus lisse, souvent dès la séance</td><td>Effet temporaire, 4 à 6 semaines en moyenne</td></tr>
+        <tr><td><strong>Pores visibles, points noirs</strong></td><td>Aspiration du sébum et des comédons, pores moins apparents</td><td>La taille des pores ne change pas durablement ; entretien nécessaire</td></tr>
+        <tr><td><strong>Peau déshydratée</strong></td><td>Confort, souplesse, ridules de déshydratation atténuées</td><td>À compléter par une routine hydratante quotidienne</td></tr>
+        <tr><td><strong>Peau grasse, acné légère</strong></td><td>Aide au nettoyage des pores, en complément des soins prescrits</td><td>Acné inflammatoire ou kystique : avis médical et traitement d’abord</td></tr>
+        <tr><td><strong>Peau sensible</strong></td><td>Aspiration et solutions réglées plus doucement</td><td>À éviter pendant une poussée de rosacée, d’eczéma ou de dermatite</td></tr>
+        <tr><td><strong>Peau mature</strong></td><td>Hydratation et éclat, en complément d’autres soins</td><td>Pas d’effet attendu sur le relâchement ni sur les volumes</td></tr>
+        <tr><td><strong>Peau mate à foncée</strong></td><td>Pas de chaleur ni de lumière laser : le soin reste envisageable</td><td>Réglages prudents, car toute irritation peut laisser une marque pigmentée</td></tr>
+      </tbody>
+    </table></div>
+    <div class="cards-grid">
       <div class="card">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-        </div>
         <h3>Avant un événement</h3>
-        <p>Mariage, soirée, shooting photo : une séance 48 à 72h avant suffit pour un effet "peau parfaite" immédiat. Le glow booster par excellence.</p>
+        <p>Mariage, soirée, photos : une séance programmée 48 à 72 heures avant laisse à une éventuelle rougeur le temps de disparaître. Pour un premier Hydrafacial, mieux vaut faire un essai quelques semaines plus tôt.</p>
       </div>
       <div class="card">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        </div>
-        <h3>Peau mature (40–60 ans)</h3>
-        <p>Soin préventif ou complémentaire aux injections, lasers et HIFU. Le Hydrafacial Syndeo maintient une peau saine qui optimise l'effet de tous vos autres soins.</p>
+        <h3>Hydrafacial pour homme</h3>
+        <p>Le protocole est le même. Il est conseillé de ne pas se raser juste avant la séance, pour limiter les picotements. En cas de poils incarnés de la barbe, l’<a href="epilation-laser-homme-nice.html">épilation laser homme</a> peut être discutée.</p>
       </div>
       <div class="card">
-        <div class="card-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
-        </div>
-        <h3>Peau grasse & imperfections</h3>
-        <p>La double action nettoyage + rééquilibrage sébacé réduit les excès de sébum et prévient les points noirs. Idéal en protocole régulier mensuel.</p>
+        <h3>Après l’été</h3>
+        <p>Soleil, sel et chlore dessèchent la peau. Le soin se programme à distance de toute exposition, une fois la peau revenue au calme. Les taches installées demandent un avis médical avant tout traitement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIF -->
+<section id="comparatif">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge">Comparatif</span>
+      <h2>Hydrafacial, peeling, microneedling ou HIFU : que choisir ?</h2>
+      <p>Ces soins n’agissent pas à la même profondeur et ne répondent pas au même besoin.</p>
+    </div>
+    <div class="table-scroll"><table class="tarifs-table">
+      <thead><tr><th>Soin</th><th>Objectif principal</th><th>Niveau d’action</th><th>Suites habituelles</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Hydrafacial Syndeo</strong></td><td>Éclat, hydratation, pores encombrés</td><td>Surface de la peau</td><td>Rougeur légère possible quelques heures</td></tr>
+        <tr><td><a href="peeling-chimique-nice.html">Peeling chimique</a></td><td>Teint, taches superficielles, texture</td><td>Épiderme, parfois derme superficiel</td><td>Desquamation de quelques jours selon l’acide et la concentration</td></tr>
+        <tr><td><a href="microneedling-nice.html">Microneedling</a></td><td>Cicatrices d’acné, texture</td><td>Derme</td><td>Rougeur de 1 à 3 jours en général</td></tr>
+        <tr><td><a href="led-luminotherapie-nice.html">LED</a></td><td>Soin d’appoint, peau réactive</td><td>Lumière sans effraction cutanée</td><td>Habituellement aucune</td></tr>
+        <tr><td><a href="hifu-nice.html">HIFU visage</a></td><td>Relâchement cutané modéré</td><td>Derme profond jusqu’au SMAS</td><td>Rougeur, léger gonflement, sensibilité passagère</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:1.5rem;">En résumé : l’Hydrafacial est un soin d’entretien et d’éclat. Si votre demande porte sur le relâchement, les cicatrices ou les taches, un autre soin sera probablement plus adapté. La consultation sert à faire ce tri.</p>
+  </div>
+</section>
+
+<!-- ETUDES -->
+<section id="efficacite" style="background:var(--gris-clair);">
+  <div class="container">
+    <div style="max-width:850px;margin:0 auto;">
+      <span class="section-badge">Données scientifiques</span>
+      <h2>L’Hydrafacial est-il efficace ? Ce que montrent les études</h2>
+      <p>Les publications sur l’hydradermabrasion existent, mais elles portent sur de <strong>petits groupes</strong> : elles donnent des indications, pas des certitudes.</p>
+      <ul class="avantages">
+        <li><span><strong>Qualité de peau.</strong> Dans un essai randomisé de 20 femmes, six séances espacées de 7 à 10 jours avec un sérum antioxydant ont été suivies d’une amélioration des ridules, des pores et de l’hyperpigmentation, sans complication rapportée [1].</span></li>
+        <li><span><strong>Durée de l’effet.</strong> Une étude d’imagerie sur 8 volontaires a observé une couche cornée affinée et plus régulière juste après le soin. Deux semaines plus tard, l’aspect du derme était revenu à l’état initial, sans changement visible du collagène [2]. Cela va dans le sens d’un effet surtout superficiel et temporaire après une séance isolée.</span></li>
+        <li><span><strong>Acné légère à modérée.</strong> Dans une étude ouverte de 20 patients, sans groupe témoin, la part de peaux jugées nettes ou presque nettes par les investigateurs est passée de 20 % à 65 % après six séances avec lumière LED bleue [3]. Une autrice travaillait pour le fabricant : ce résultat reste à confirmer.</span></li>
+      </ul>
+      <p class="sources">Sources (PubMed) : [1] Freedman BM, <em>J Cosmet Dermatol</em>, 2008 — <a href="https://doi.org/10.1111/j.1473-2165.2008.00406.x" rel="noopener">doi:10.1111/j.1473-2165.2008.00406.x</a>. [2] Razi S. et al., <em>Skin Res Technol</em>, 2024 — <a href="https://doi.org/10.1111/srt.13684" rel="noopener">doi:10.1111/srt.13684</a>. [3] Storgard R. et al., <em>J Clin Aesthet Dermatol</em>, 2022 — <a href="https://pubmed.ncbi.nlm.nih.gov/36569524/" rel="noopener">PubMed 36569524</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTRE-INDICATIONS -->
+<section id="contre-indications">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge">Sécurité</span>
+      <h2>Contre-indications et effets secondaires de l’Hydrafacial</h2>
+      <p>Le soin est peu agressif, mais il n’est pas adapté à toutes les situations. Ces points sont vérifiés avant la séance.</p>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3>Quand faut-il reporter ou éviter le soin ?</h3>
+        <ul class="avantages">
+          <li>Infection de la peau, bouton de fièvre (herpès) ou plaie sur le visage</li>
+          <li>Coup de soleil ou peau irritée</li>
+          <li>Poussée d’eczéma, de psoriasis, de dermatite ou de rosacée</li>
+          <li>Acné sévère ou inflammatoire non traitée</li>
+          <li>Isotrétinoïne orale en cours ou récente : délai fixé par le médecin</li>
+          <li>Lésion suspecte ou non diagnostiquée sur la zone</li>
+          <li>Grossesse et allaitement : par prudence, avis médical préalable</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Que faut-il signaler avant la séance ?</h3>
+        <ul class="avantages">
+          <li>Une allergie à l’aspirine ou aux salicylés, aux produits de la mer ou à un cosmétique</li>
+          <li>Un traitement anticoagulant, immunosuppresseur ou photosensibilisant</li>
+          <li>Des injections, un laser ou un peeling récents</li>
+          <li>Une épilepsie, si de la lumière LED est associée</li>
+        </ul>
+        <h3 style="margin-top:2rem;">Quels effets secondaires sont possibles ?</h3>
+        <p>Rougeur, sensation de tiraillement, sécheresse ou picotements, le plus souvent pendant quelques heures à deux jours. Plus rarement : petites marques d’aspiration, poussée de boutons, réaction allergique, réveil d’un herpès ou tache pigmentaire après irritation. Une rougeur qui s’étend, une douleur, un gonflement ou des cloques doivent conduire à rappeler la clinique (<a href="tel:+33493212152">04 93 21 21 52</a>). En cas de gêne respiratoire ou de gonflement du visage, appelez le 15 ou le 112.</p>
       </div>
     </div>
   </div>
@@ -743,20 +949,20 @@ footer a:hover { color: var(--or-champagne); }
     <div class="two-col">
       <div>
         <span class="section-badge">Protocoles combinés</span>
-        <h2>Hydrafacial & soins combinés : la force du bilan global</h2>
-        <p>À la Clinique Laser de la Riviera, le Hydrafacial Syndeo s'intègre dans des protocoles de soins combinés sous la supervision du <strong>Dr Uriel Assouline, chirurgien esthétique</strong> — une approche globale que peu de centres à Nice peuvent offrir.</p>
+        <h2>Peut-on associer l’Hydrafacial à d’autres soins ?</h2>
+        <p>Oui, à condition de respecter un ordre et des délais. Le programme est établi avec le <strong><a href="a-propos-dr-assouline.html">Dr Uriel Assouline</a>, chirurgien esthétique</strong>, après examen de la peau.</p>
         <ul class="avantages">
-          <li><strong>Avant injections :</strong> toxine botulique ou acide hyaluronique — le Hydrafacial prépare la peau pour optimiser la réceptivité</li>
-          <li><strong>Avec laser Pico ou CO2 :</strong> prépare ou prolonge les effets des soins laser en maintenant une peau hydratée et saine</li>
-          <li><strong>Avec HIFU :</strong> synergie entre l'effet tenseur du HIFU et l'éclat immédiat du Hydrafacial pour un résultat rajeunissant global</li>
-          <li><strong>Avec PRP :</strong> infusion de plasma riche en plaquettes via la technologie vortex pour une action régénérante renforcée</li>
+          <li><span><strong>Avec des injections :</strong> l’Hydrafacial se fait de préférence avant. Après toxine botulique ou acide hyaluronique, on attend le délai indiqué par le médecin.</span></li>
+          <li><span><strong>Avec un laser :</strong> jamais sur une peau encore irritée. Le soin reprend après cicatrisation complète.</span></li>
+          <li><span><strong>Avec le HIFU :</strong> les deux soins ont des objectifs différents, relâchement pour le <a href="hifu-nice.html">HIFU</a>, éclat et hydratation pour l’Hydrafacial. Ils peuvent se succéder dans un même programme.</span></li>
+          <li><span><strong>Avec l’épilation laser du visage :</strong> les séances sont espacées pour ne pas cumuler les irritations. Voir l’<a href="epilation-laser-nice.html">épilation laser à Nice</a>.</span></li>
         </ul>
       </div>
       <div>
         <span class="section-badge">Tarifs & fréquence</span>
         <h2>Combien de séances et à quel prix ?</h2>
-        <p><strong>En séance unique :</strong> résultats visibles dès la première séance, effets durables 4 à 6 semaines. Idéal avant un événement.</p>
-        <p><strong>En protocole mensuel :</strong> transformation progressive et profonde sur 6 mois — texture, éclat, hydratation, pores.</p>
+        <p><strong>En séance unique :</strong> effet d’éclat souvent visible dès la séance, pendant 4 à 6 semaines en moyenne. Utile avant un événement.</p>
+        <p><strong>En entretien :</strong> une séance par mois environ, si la peau le tolère bien. Le rythme est réévalué selon le résultat observé ; il n’y a pas de nombre de séances imposé.</p>
         <table class="tarifs-table">
           <thead>
             <tr><th>Protocole</th><th>Tarif indicatif</th></tr>
@@ -775,60 +981,87 @@ footer a:hover { color: var(--or-champagne); }
 </section>
 
 <!-- FAQ -->
-<section id="tarifs" style="padding:4rem 0;background:#FAF0F2;"><div style="max-width:900px;margin:0 auto;padding:0 1.5rem;"><span style="font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#B76E79;">Tarifs</span><h2 style="margin:.4rem 0 1rem;">Prix de l'Hydrafacial à Nice</h2><p>Tarifs des séances à la Clinique de la Riviera, Centre Laser, à Nice.</p><h3 style="margin:2rem 0 .6rem;color:#6B2737;font-family:inherit;font-size:1.15rem;">Hydrafacial, par séance</h3><table style="width:100%;border-collapse:collapse;font-size:.95rem;background:#fff;"><thead><tr><th style="text-align:left;padding:.7rem 1rem;background:#B76E79;color:#fff;">Soin</th><th style="text-align:right;padding:.7rem 1rem;background:#B76E79;color:#fff;">Tarif</th></tr></thead><tbody><tr style="background:#fff"><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;">Formule Essentielle</td><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;text-align:right;white-space:nowrap;"><strong>165 €</strong></td></tr><tr style="background:#FAF0F2"><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;">Formule Intense</td><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;text-align:right;white-space:nowrap;"><strong>215 €</strong></td></tr><tr style="background:#fff"><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;">Formule Suprême</td><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;text-align:right;white-space:nowrap;"><strong>275 €</strong></td></tr></tbody></table><p style="margin-top:1rem;font-size:.85rem;">Tarifs indicatifs TTC. Le protocole et le devis définitif sont établis lors de la consultation médicale.</p><p style="margin-top:1.2rem;"><a href="https://www.doctolib.fr/chirurgien-plastique/nice/uriel-assouline" target="_blank" rel="noopener" style="display:inline-block;background:#B76E79;color:#fff;padding:.9rem 1.8rem;border-radius:999px;text-decoration:none;">Prendre RDV sur Doctolib</a></p></div></section>
+<section id="tarifs" style="padding:4rem 0;background:#FAF0F2;"><div style="max-width:900px;margin:0 auto;padding:0 1.5rem;"><span style="font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#B76E79;">Tarifs</span><h2 style="margin:.4rem 0 1rem;">Prix de l'Hydrafacial à Nice</h2><p>À la Clinique Laser de la Riviera, une séance d’Hydrafacial Syndeo coûte <strong>165 €, 215 € ou 275 €</strong> selon la formule. La formule est choisie après examen de la peau. Il s’agit d’un soin esthétique : il n’est pas pris en charge par l’Assurance maladie.</p><h3 style="margin:2rem 0 .6rem;color:#6B2737;font-family:inherit;font-size:1.15rem;">Hydrafacial, par séance</h3><table style="width:100%;border-collapse:collapse;font-size:.95rem;background:#fff;"><thead><tr><th style="text-align:left;padding:.7rem 1rem;background:#B76E79;color:#fff;">Soin</th><th style="text-align:right;padding:.7rem 1rem;background:#B76E79;color:#fff;">Tarif</th></tr></thead><tbody><tr style="background:#fff"><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;">Formule Essentielle</td><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;text-align:right;white-space:nowrap;"><strong>165 €</strong></td></tr><tr style="background:#FAF0F2"><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;">Formule Intense</td><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;text-align:right;white-space:nowrap;"><strong>215 €</strong></td></tr><tr style="background:#fff"><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;">Formule Suprême</td><td style="padding:.7rem 1rem;border-bottom:1px solid #F0DDE0;text-align:right;white-space:nowrap;"><strong>275 €</strong></td></tr></tbody></table><p style="margin-top:1rem;font-size:.85rem;">Tarifs indicatifs TTC. Le protocole et le devis définitif sont établis lors de la consultation médicale.</p><p style="margin-top:1.2rem;"><a href="https://www.doctolib.fr/chirurgien-plastique/nice/uriel-assouline" target="_blank" rel="noopener" style="display:inline-block;background:#B76E79;color:#fff;padding:.9rem 1.8rem;border-radius:999px;text-decoration:none;">Prendre RDV sur Doctolib</a></p></div></section>
 <section id="faq">
   <div class="container">
     <div class="section-header">
       <span class="section-badge">Questions fréquentes</span>
-      <h2>Tout savoir sur le Hydrafacial à Nice</h2>
+      <h2>Questions fréquentes sur l’Hydrafacial à Nice</h2>
     </div>
     <div class="faq-list">
-
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Qu'est-ce que le Hydrafacial Syndeo exactement ?</button>
+        <button class="faq-q" aria-expanded="false">Qu’est-ce que l’Hydrafacial Syndeo ?</button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>Le Hydrafacial Syndeo est un soin visage médicalisé qui combine en une seule séance : <strong>nettoyage en profondeur, exfoliation, extraction des impuretés et infusion d'actifs personnalisés</strong>. La technologie vortex-fusion brevetée permet d'agir simultanément sur toutes ces étapes, généralement sans éviction sociale.</p>
+          <p>L’Hydrafacial Syndeo est un soin du visage par hydradermabrasion. En une séance de 45 à 60 minutes, il associe <strong>nettoyage, exfoliation douce, aspiration des impuretés et application d’actifs hydratants</strong>. Syndeo est le nom de l’appareil utilisé.</p>
         </div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Combien de séances Hydrafacial faut-il pour voir des résultats ?</button>
+        <button class="faq-q" aria-expanded="false">Quel est le prix d’un Hydrafacial à Nice ?</button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>Les résultats sont visibles <strong>dès la première séance</strong> et durent 4 à 6 semaines. Pour une transformation profonde et durable de la peau, une séance mensuelle est recommandée. Sur 6 mois de protocole régulier, les patients observent une amélioration significative de la texture, de l'éclat et de l'hydratation.</p>
+          <p>À la Clinique Laser de la Riviera, la séance est à <strong>165 €</strong> (Essentielle), <strong>215 €</strong> (Intense) ou <strong>275 €</strong> (Suprême). Le forfait de 6 séances est établi sur devis. Voir la <a href="#tarifs">grille de prix</a>.</p>
         </div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Le Hydrafacial est-il douloureux ?</button>
+        <button class="faq-q" aria-expanded="false">Combien de temps dure l’effet d’un Hydrafacial ?</button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>Non. Le Hydrafacial Syndeo est décrit par nos patients comme une expérience <strong>agréable et relaxante</strong>. Une légère rougeur transitoire est possible. Vous pouvez en général reprendre vos activités immédiatement après la séance, avec un teint lumineux.</p>
+          <p>L’effet d’éclat dure en moyenne <strong>4 à 6 semaines</strong>. Il varie selon la peau, l’exposition au soleil, le tabac et la routine quotidienne. C’est un effet temporaire, qui s’entretient.</p>
         </div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Le Hydrafacial convient-il à tous les types de peau ?</button>
+        <button class="faq-q" aria-expanded="false">Combien de séances d’Hydrafacial faut-il ?</button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>Oui. Le Hydrafacial Syndeo s'adapte à tous les types de peau : sèche, grasse, mixte, sensible, mature. La version Syndeo permet au praticien de personnaliser les actifs en temps réel selon vos besoins spécifiques. C'est l'un des soins les plus polyvalents disponibles aujourd'hui.</p>
+          <p>Une séance peut suffire pour un coup d’éclat. Pour des pores encombrés ou une peau grasse, une séance par mois environ est souvent proposée, puis le rythme est adapté. Aucun nombre de séances n’est imposé.</p>
         </div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Peut-on faire un Hydrafacial avant des injections ?</button>
+        <button class="faq-q" aria-expanded="false">L’Hydrafacial est-il douloureux ?</button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>Oui, et c'est même recommandé. Le Hydrafacial Syndeo réalisé quelques jours avant des injections de toxine botulique ou d'acide hyaluronique prépare la peau et optimise sa réceptivité, ce qui améliore le rendu final des injections. Le Dr Assouline peut vous proposer ce protocole combiné lors de votre consultation.</p>
+          <p>Le soin est en général bien toléré. On ressent une fraîcheur et une aspiration, parfois de légers picotements pendant l’exfoliation. L’intensité de l’aspiration est réglable.</p>
         </div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Quel est le prix d'un Hydrafacial Syndeo à Nice ?</button>
+        <button class="faq-q" aria-expanded="false">Peut-on faire un Hydrafacial quand on a de l’acné ou de la rosacée ?</button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>Le tarif d'une séance Hydrafacial Syndeo est de <strong>165 €</strong> (Essentielle), <strong>215 €</strong> (Intense) ou <strong>275 €</strong> (Suprême) selon le protocole choisi (voir la <a href="#tarifs">grille de prix</a>). Des forfaits mensuels sont disponibles pour les protocoles réguliers. Un devis personnalisé vous est remis lors de la consultation initiale.</p>
+          <p>En cas d’acné légère, le soin peut compléter un traitement, après avis médical. Il est évité sur une acné très inflammatoire et pendant une poussée de rosacée. Dans ces situations, une consultation dermatologique passe en premier.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Peut-on faire un Hydrafacial enceinte ou pendant l’allaitement ?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <p>Par prudence, le soin n’est pas réalisé sans avis médical, car certaines solutions contiennent des acides exfoliants et d’autres actifs. Signalez toujours une grossesse ou un allaitement en prenant rendez-vous.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Peut-on se maquiller et s’exposer au soleil après un Hydrafacial ?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <p>Le maquillage est en général repris le lendemain. Évitez l’exposition directe pendant les jours qui suivent et appliquez une protection SPF 50. La peau fraîchement exfoliée est plus sensible au soleil.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Faut-il faire l’Hydrafacial avant ou après des injections ?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <p>De préférence avant, quelques jours plus tôt. Après une toxine botulique ou de l’acide hyaluronique, il faut attendre le délai fixé par le médecin, car l’aspiration et les manipulations du visage ne sont pas souhaitables juste après.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Où faire un Hydrafacial Syndeo près de Cagnes-sur-Mer ou de Monaco ?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <p>La Clinique Laser de la Riviera se trouve au <strong>31 rue Meyerbeer, 06000 Nice</strong> (Carré d’Or). Depuis Cagnes-sur-Mer, Saint-Laurent-du-Var ou Monaco, on y accède en voiture ou en TER jusqu’à la gare de Nice-Ville. Rendez-vous au 04 93 21 21 52 ou sur Doctolib.</p>
         </div></div>
       </div>
 
     </div>
     <div class="disclaimer" style="margin-top:3rem; max-width:800px; margin-left:auto; margin-right:auto;">
-      Conformément aux recommandations du CNOM, les résultats présentés sont indicatifs et peuvent varier selon les patients et le type de peau. Une évaluation préalable est recommandée avant toute séance.
+      Ces informations sont générales et ne remplacent pas une consultation. Les effets décrits sont indicatifs et varient selon les personnes et le type de peau. Une évaluation préalable est nécessaire avant toute séance.
     </div>
   </div>
 </section>
@@ -839,8 +1072,8 @@ footer a:hover { color: var(--or-champagne); }
 <!-- CTA BANNER -->
 <section class="cta-banner" id="contact">
   <div class="container">
-    <h2>Offrez à votre peau le soin qu'elle mérite</h2>
-    <p>Réservez votre séance Hydrafacial Syndeo à la Clinique Laser de la Riviera. Protocole personnalisé défini avec le Dr Assouline, chirurgien esthétique.</p>
+    <h2>Prendre rendez-vous pour un Hydrafacial à Nice</h2>
+    <p>Clinique Laser de la Riviera, 31 rue Meyerbeer, Nice. Le protocole est défini après examen de votre peau.</p>
     <a href="tel:+33493212152" class="btn-primary">Appeler le cabinet</a>
     <a href="/" class="btn-outline" style="margin-left:1rem;">Voir tous nos soins</a>
   </div>
